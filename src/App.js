@@ -42,7 +42,7 @@ export default function App() {
       <div className="glow glow-one" />
       <div className="glow glow-two" />
 
-      {!celebrating ? (
+      {celebrating ? (
         <section className="content">
           <p className="eyebrow">A NEW BEGINNING AWAITS</p>
 
