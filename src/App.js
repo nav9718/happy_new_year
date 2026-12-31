@@ -91,6 +91,10 @@ export default function App() {
             May every dream turn into reality and
             every new day bring you closer to greatness.
           </p>
+              <p className="signature">
+  With Warm Wishes & Love,
+  <span>Navdeep ❤️</span>
+</p>
 
           <h3>Cheers to new beginnings! 🥂</h3>
 
